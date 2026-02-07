@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Mochi</title>
+    <style>
+        :root {
+            /* Palette */
+            --bg-page: #F6F1E8;
+            --bg-card: #FCFBF9;
+            --text-primary: #333333;
+            --text-secondary: #666666;
+            --text-muted: #8E8E93;
+            --border-subtle: #E5E5E0;
+            --font-system: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            --spacing-unit: 8px;
+        }
+
+        * {
+            box-sizing: border-box;
+            background-repeat: no-repeat;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: var(--bg-page);
+            font-family: var(--font-system);
+            color: var(--text-primary);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+
+            /* Center vertically and horizontally */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .policy-card {
+            background-color: var(--bg-card);
+            max-width: 640px;
+            width: 100%;
+            border: 1px solid var(--border-subtle);
+            border-radius: 12px;
+            padding: 40px;
+            /* Generous padding */
+            box-shadow: none;
+            /* No shadows */
+            overflow: hidden;
+            /* Ensure rounded corners clip the image */
+            position: relative;
+            /* Context for absolute positioning */
+        }
+
+        /* Responsive adjustments for mobile */
+        @media (max-width: 600px) {
+            .policy-card {
+                padding: 24px;
+                border: none;
+                background-color: transparent;
+                /* Seamless on small screens per common minimal patterns, or keep card? 
+                                                Prompt said "Soft rounded border around the content". 
+                                                Let's keep the card but maybe reduce padding. */
+                border: 1px solid var(--border-subtle);
+                background-color: var(--bg-card);
+                margin-top: 20px;
+                margin-bottom: 20px;
+            }
+
+            body {
+                align-items: flex-start;
+                /* Allow scroll on small screens */
+            }
+
+            .peeking-mochi {
+                width: 160px;
+                /* Proportional on mobile */
+                bottom: -60px;
+                right: -20px;
+            }
+        }
+
+        /* Typography & Layout */
+        .header {
+            text-align: center;
+            margin-bottom: 48px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .logo {
+            width: 80px;
+            height: 80px;
+            margin-bottom: 24px;
+            border-radius: 20px;
+            /* Slightly rounded icon shape */
+            display: inline-block;
+            object-fit: contain;
+        }
+
+        h1 {
+            font-size: 28px;
+            font-weight: 700;
+            margin: 0 0 16px 0;
+            letter-spacing: -0.02em;
+            color: var(--text-primary);
+        }
+
+        .intro {
+            font-size: 17px;
+            color: var(--text-secondary);
+            max-width: 480px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        section {
+            margin-bottom: 32px;
+            position: relative;
+            z-index: 1;
+        }
+
+        h2 {
+            font-size: 13px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: var(--text-muted);
+            margin: 0 0 12px 0;
+        }
+
+        p {
+            margin: 0;
+            font-size: 16px;
+            color: var(--text-primary);
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+            border-bottom: 1px solid var(--border-subtle);
+            padding-bottom: 1px;
+            transition: border-color 0.2s;
+        }
+
+        a:hover {
+            border-bottom-color: var(--text-muted);
+        }
+
+        footer {
+            margin-top: 64px;
+            text-align: center;
+            font-size: 13px;
+            color: var(--text-muted);
+            border-top: 1px solid var(--border-subtle);
+            padding-top: 32px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .peeking-mochi {
+            position: absolute;
+            bottom: -150px;
+            /* Hide bottom half */
+            right: -40px;
+            width: 320px;
+            /* Make it much bigger */
+            height: auto;
+            opacity: 1;
+            pointer-events: none;
+            z-index: 0;
+            transform: rotate(-5deg);
+            /* Subtle peek angle */
+        }
+    </style>
+</head>
+
+<body>
+
+    <main class="policy-card">
+        <div class="header">
+            <img src="mochi_imgupscaler.ai_General_4K.jpg" alt="Mochi App Logo" class="logo">
+            <h1>Privacy Policy</h1>
+            <p class="intro">Mochi is a privacy-first expense tracker. Your financial data is yours alone.</p>
+        </div>
+
+        <section>
+            <h2>1. Data Collection</h2>
+            <p>Mochi does not collect, analyze, or harvest any of your personal data. We have no access to your
+                financial entries, categories, or notes.</p>
+        </section>
+
+        <section>
+            <h2>2. Accounts</h2>
+            <p>No account creation, sign-up, or login is required. You can use all features of the app immediately
+                without providing an email or phone number.</p>
+        </section>
+
+        <section>
+            <h2>3. Data Storage</h2>
+            <p>All your data is stored locally on your device. If you have iCloud enabled, your data securely syncs
+                across your devices via Apple’s CloudKit. We do not maintain external servers for your data.</p>
+        </section>
+
+        <section>
+            <h2>4. Tracking & Ads</h2>
+            <p>Mochi is free from advertisements, third-party trackers, and analytics software. Your usage is never
+                monitored or profiled.</p>
+        </section>
+
+        <section>
+            <h2>5. Data Sharing</h2>
+            <p>We do not sell, rent, or share your data with third parties. Your financial life remains strictly on your
+                device and your personal iCloud account.</p>
+        </section>
+
+        <section>
+            <h2>6. Third-Party Services</h2>
+            <p>Mochi relies exclusively on Apple system services (such as iCloud) to function. Use of these services is
+                subject to Apple’s privacy policy.</p>
+        </section>
+
+        <section>
+            <h2>7. Contact</h2>
+            <p>If you have questions, please reach out at <a
+                    href="mailto:support@mochiapp.com">support@mochiapp.com</a>.</p>
+        </section>
+
+        <footer>
+            Last updated: February 7, 2026
+        </footer>
+
+        <img src="MochiCharacter.png" alt="" class="peeking-mochi">
+    </main>
+
+</body>
+
+</html>
